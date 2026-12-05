@@ -1,0 +1,11 @@
+# gh-preflight configuration for OnCampus
+
+base_branch = "main"
+strict = false
+max_file_mb = 5.0
+block_on_merge_conflict = true
+
+# Ignore demo seed passwords in server/src/seed.js
+ignore_paths = [
+  "server/src/seed.js",
+]
